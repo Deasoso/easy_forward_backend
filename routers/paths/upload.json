@@ -1,0 +1,14 @@
+{
+  "/search": {
+    "post": {
+      "security": [{
+        "token": []
+      }],   
+      "x-oai-controller": [{
+        "file": "coinprice",
+        "handler": "search"
+      }],
+      "responses": { "200": { "description": "返回成功" } }
+    }
+  }
+}
